@@ -1,0 +1,1035 @@
+2025-11-15 19:02:47,794 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 1)
+2025-11-15 19:02:47,797 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:03:53,674 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:03:57,845 - ERROR - Error during scraping attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x00B26EE3+174339]
+	(No symbol) [0x00A50A51]
+	(No symbol) [0x00766FF6]
+	(No symbol) [0x00782629]
+	(No symbol) [0x00787110]
+	(No symbol) [0x00780348]
+	(No symbol) [0x007BCD39]
+	(No symbol) [0x007BCA08]
+	(No symbol) [0x007BDC9D]
+	(No symbol) [0x007BDBBA]
+	(No symbol) [0x007B6DA6]
+	(No symbol) [0x00791034]
+	(No symbol) [0x00791F8D]
+	GetHandleVerifier [0x00BC4B1C+820540]
+	sqlite3_dbdata_init [0x00C853EE+653550]
+	sqlite3_dbdata_init [0x00C84E09+652041]
+	sqlite3_dbdata_init [0x00C797CC+605388]
+	sqlite3_dbdata_init [0x00C85D9B+656027]
+	(No symbol) [0x00A5FE6C]
+	(No symbol) [0x00A583B8]
+	(No symbol) [0x00A584DD]
+	(No symbol) [0x00A45818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:03:57,851 - INFO - Progress: error - Error on attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x00B26EE3+174339]
+	(No symbol) [0x00A50A51]
+	(No symbol) [0x00766FF6]
+	(No symbol) [0x00782629]
+	(No symbol) [0x00787110]
+	(No symbol) [0x00780348]
+	(No symbol) [0x007BCD39]
+	(No symbol) [0x007BCA08]
+	(No symbol) [0x007BDC9D]
+	(No symbol) [0x007BDBBA]
+	(No symbol) [0x007B6DA6]
+	(No symbol) [0x00791034]
+	(No symbol) [0x00791F8D]
+	GetHandleVerifier [0x00BC4B1C+820540]
+	sqlite3_dbdata_init [0x00C853EE+653550]
+	sqlite3_dbdata_init [0x00C84E09+652041]
+	sqlite3_dbdata_init [0x00C797CC+605388]
+	sqlite3_dbdata_init [0x00C85D9B+656027]
+	(No symbol) [0x00A5FE6C]
+	(No symbol) [0x00A583B8]
+	(No symbol) [0x00A584DD]
+	(No symbol) [0x00A45818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:03:57,858 - INFO - Progress: retry - Retrying in 5 seconds
+2025-11-15 19:04:02,860 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 2)
+2025-11-15 19:04:02,861 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:05:01,017 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:05:09,786 - ERROR - Error during scraping attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x00A36EE3+174339]
+	(No symbol) [0x00960A51]
+	(No symbol) [0x00676FF6]
+	(No symbol) [0x00692629]
+	(No symbol) [0x00697110]
+	(No symbol) [0x00690348]
+	(No symbol) [0x006CCD39]
+	(No symbol) [0x006CCA08]
+	(No symbol) [0x006CDC9D]
+	(No symbol) [0x006CDBBA]
+	(No symbol) [0x006C6DA6]
+	(No symbol) [0x006A1034]
+	(No symbol) [0x006A1F8D]
+	GetHandleVerifier [0x00AD4B1C+820540]
+	sqlite3_dbdata_init [0x00B953EE+653550]
+	sqlite3_dbdata_init [0x00B94E09+652041]
+	sqlite3_dbdata_init [0x00B897CC+605388]
+	sqlite3_dbdata_init [0x00B95D9B+656027]
+	(No symbol) [0x0096FE6C]
+	(No symbol) [0x009683B8]
+	(No symbol) [0x009684DD]
+	(No symbol) [0x00955818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:05:09,797 - INFO - Progress: error - Error on attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x00A36EE3+174339]
+	(No symbol) [0x00960A51]
+	(No symbol) [0x00676FF6]
+	(No symbol) [0x00692629]
+	(No symbol) [0x00697110]
+	(No symbol) [0x00690348]
+	(No symbol) [0x006CCD39]
+	(No symbol) [0x006CCA08]
+	(No symbol) [0x006CDC9D]
+	(No symbol) [0x006CDBBA]
+	(No symbol) [0x006C6DA6]
+	(No symbol) [0x006A1034]
+	(No symbol) [0x006A1F8D]
+	GetHandleVerifier [0x00AD4B1C+820540]
+	sqlite3_dbdata_init [0x00B953EE+653550]
+	sqlite3_dbdata_init [0x00B94E09+652041]
+	sqlite3_dbdata_init [0x00B897CC+605388]
+	sqlite3_dbdata_init [0x00B95D9B+656027]
+	(No symbol) [0x0096FE6C]
+	(No symbol) [0x009683B8]
+	(No symbol) [0x009684DD]
+	(No symbol) [0x00955818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:05:09,814 - INFO - Progress: retry - Retrying in 10 seconds
+2025-11-15 19:05:19,825 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 3)
+2025-11-15 19:05:19,830 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:06:06,270 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:06:12,271 - ERROR - Error during scraping attempt 3: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x013E6EE3+174339]
+	(No symbol) [0x01310A51]
+	(No symbol) [0x01026FF6]
+	(No symbol) [0x01042629]
+	(No symbol) [0x01047110]
+	(No symbol) [0x01040348]
+	(No symbol) [0x0107CD39]
+	(No symbol) [0x0107CA08]
+	(No symbol) [0x0107DC9D]
+	(No symbol) [0x0107DBBA]
+	(No symbol) [0x01076DA6]
+	(No symbol) [0x01051034]
+	(No symbol) [0x01051F8D]
+	GetHandleVerifier [0x01484B1C+820540]
+	sqlite3_dbdata_init [0x015453EE+653550]
+	sqlite3_dbdata_init [0x01544E09+652041]
+	sqlite3_dbdata_init [0x015397CC+605388]
+	sqlite3_dbdata_init [0x01545D9B+656027]
+	(No symbol) [0x0131FE6C]
+	(No symbol) [0x013183B8]
+	(No symbol) [0x013184DD]
+	(No symbol) [0x01305818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:06:12,279 - INFO - Progress: error - Error on attempt 3: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+	GetHandleVerifier [0x013E6EE3+174339]
+	(No symbol) [0x01310A51]
+	(No symbol) [0x01026FF6]
+	(No symbol) [0x01042629]
+	(No symbol) [0x01047110]
+	(No symbol) [0x01040348]
+	(No symbol) [0x0107CD39]
+	(No symbol) [0x0107CA08]
+	(No symbol) [0x0107DC9D]
+	(No symbol) [0x0107DBBA]
+	(No symbol) [0x01076DA6]
+	(No symbol) [0x01051034]
+	(No symbol) [0x01051F8D]
+	GetHandleVerifier [0x01484B1C+820540]
+	sqlite3_dbdata_init [0x015453EE+653550]
+	sqlite3_dbdata_init [0x01544E09+652041]
+	sqlite3_dbdata_init [0x015397CC+605388]
+	sqlite3_dbdata_init [0x01545D9B+656027]
+	(No symbol) [0x0131FE6C]
+	(No symbol) [0x013183B8]
+	(No symbol) [0x013184DD]
+	(No symbol) [0x01305818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:06:12,332 - INFO - Progress: retry - Retrying in 15 seconds
+2025-11-15 19:06:27,334 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 4)
+2025-11-15 19:06:27,335 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:06:39,323 - ERROR - Error during scraping attempt 4: Remote end closed connection without response
+2025-11-15 19:06:39,324 - INFO - Progress: error - Error on attempt 4: Remote end closed connection without response
+2025-11-15 19:06:39,325 - INFO - Progress: failed - All retry attempts exhausted
+2025-11-15 19:13:34,256 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 1)
+2025-11-15 19:13:34,263 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:14:13,000 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:14:19,278 - ERROR - Error during scraping attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x01236EE3+174339]
+	(No symbol) [0x01160A51]
+	(No symbol) [0x00E76FF6]
+	(No symbol) [0x00E92629]
+	(No symbol) [0x00E97110]
+	(No symbol) [0x00E90348]
+	(No symbol) [0x00ECCD39]
+	(No symbol) [0x00ECCA08]
+	(No symbol) [0x00ECDC9D]
+	(No symbol) [0x00ECDBBA]
+	(No symbol) [0x00EC6DA6]
+	(No symbol) [0x00EA1034]
+	(No symbol) [0x00EA1F8D]
+	GetHandleVerifier [0x012D4B1C+820540]
+	sqlite3_dbdata_init [0x013953EE+653550]
+	sqlite3_dbdata_init [0x01394E09+652041]
+	sqlite3_dbdata_init [0x013897CC+605388]
+	sqlite3_dbdata_init [0x01395D9B+656027]
+	(No symbol) [0x0116FE6C]
+	(No symbol) [0x011683B8]
+	(No symbol) [0x011684DD]
+	(No symbol) [0x01155818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:14:19,290 - INFO - Progress: error - Error on attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x01236EE3+174339]
+	(No symbol) [0x01160A51]
+	(No symbol) [0x00E76FF6]
+	(No symbol) [0x00E92629]
+	(No symbol) [0x00E97110]
+	(No symbol) [0x00E90348]
+	(No symbol) [0x00ECCD39]
+	(No symbol) [0x00ECCA08]
+	(No symbol) [0x00ECDC9D]
+	(No symbol) [0x00ECDBBA]
+	(No symbol) [0x00EC6DA6]
+	(No symbol) [0x00EA1034]
+	(No symbol) [0x00EA1F8D]
+	GetHandleVerifier [0x012D4B1C+820540]
+	sqlite3_dbdata_init [0x013953EE+653550]
+	sqlite3_dbdata_init [0x01394E09+652041]
+	sqlite3_dbdata_init [0x013897CC+605388]
+	sqlite3_dbdata_init [0x01395D9B+656027]
+	(No symbol) [0x0116FE6C]
+	(No symbol) [0x011683B8]
+	(No symbol) [0x011684DD]
+	(No symbol) [0x01155818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:14:19,342 - INFO - Progress: retry - Retrying in 5 seconds
+2025-11-15 19:14:24,347 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 2)
+2025-11-15 19:14:24,351 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:15:07,970 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:15:13,105 - ERROR - Error during scraping attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x00DC6EE3+174339]
+	(No symbol) [0x00CF0A51]
+	(No symbol) [0x00A06FF6]
+	(No symbol) [0x00A22629]
+	(No symbol) [0x00A27110]
+	(No symbol) [0x00A20348]
+	(No symbol) [0x00A5CD39]
+	(No symbol) [0x00A5CA08]
+	(No symbol) [0x00A5DC9D]
+	(No symbol) [0x00A5DBBA]
+	(No symbol) [0x00A56DA6]
+	(No symbol) [0x00A31034]
+	(No symbol) [0x00A31F8D]
+	GetHandleVerifier [0x00E64B1C+820540]
+	sqlite3_dbdata_init [0x00F253EE+653550]
+	sqlite3_dbdata_init [0x00F24E09+652041]
+	sqlite3_dbdata_init [0x00F197CC+605388]
+	sqlite3_dbdata_init [0x00F25D9B+656027]
+	(No symbol) [0x00CFFE6C]
+	(No symbol) [0x00CF83B8]
+	(No symbol) [0x00CF84DD]
+	(No symbol) [0x00CE5818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:15:13,105 - INFO - Progress: error - Error on attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x00DC6EE3+174339]
+	(No symbol) [0x00CF0A51]
+	(No symbol) [0x00A06FF6]
+	(No symbol) [0x00A22629]
+	(No symbol) [0x00A27110]
+	(No symbol) [0x00A20348]
+	(No symbol) [0x00A5CD39]
+	(No symbol) [0x00A5CA08]
+	(No symbol) [0x00A5DC9D]
+	(No symbol) [0x00A5DBBA]
+	(No symbol) [0x00A56DA6]
+	(No symbol) [0x00A31034]
+	(No symbol) [0x00A31F8D]
+	GetHandleVerifier [0x00E64B1C+820540]
+	sqlite3_dbdata_init [0x00F253EE+653550]
+	sqlite3_dbdata_init [0x00F24E09+652041]
+	sqlite3_dbdata_init [0x00F197CC+605388]
+	sqlite3_dbdata_init [0x00F25D9B+656027]
+	(No symbol) [0x00CFFE6C]
+	(No symbol) [0x00CF83B8]
+	(No symbol) [0x00CF84DD]
+	(No symbol) [0x00CE5818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:15:13,120 - INFO - Progress: retry - Retrying in 10 seconds
+2025-11-15 19:15:23,123 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 3)
+2025-11-15 19:15:23,123 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:15:56,991 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:16:02,544 - ERROR - Error during scraping attempt 3: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x01316EE3+174339]
+	(No symbol) [0x01240A51]
+	(No symbol) [0x00F56FF6]
+	(No symbol) [0x00F72629]
+	(No symbol) [0x00F77110]
+	(No symbol) [0x00F70348]
+	(No symbol) [0x00FACD39]
+	(No symbol) [0x00FACA08]
+	(No symbol) [0x00FADC9D]
+	(No symbol) [0x00FADBBA]
+	(No symbol) [0x00FA6DA6]
+	(No symbol) [0x00F81034]
+	(No symbol) [0x00F81F8D]
+	GetHandleVerifier [0x013B4B1C+820540]
+	sqlite3_dbdata_init [0x014753EE+653550]
+	sqlite3_dbdata_init [0x01474E09+652041]
+	sqlite3_dbdata_init [0x014697CC+605388]
+	sqlite3_dbdata_init [0x01475D9B+656027]
+	(No symbol) [0x0124FE6C]
+	(No symbol) [0x012483B8]
+	(No symbol) [0x012484DD]
+	(No symbol) [0x01235818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:16:02,554 - INFO - Progress: error - Error on attempt 3: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x01316EE3+174339]
+	(No symbol) [0x01240A51]
+	(No symbol) [0x00F56FF6]
+	(No symbol) [0x00F72629]
+	(No symbol) [0x00F77110]
+	(No symbol) [0x00F70348]
+	(No symbol) [0x00FACD39]
+	(No symbol) [0x00FACA08]
+	(No symbol) [0x00FADC9D]
+	(No symbol) [0x00FADBBA]
+	(No symbol) [0x00FA6DA6]
+	(No symbol) [0x00F81034]
+	(No symbol) [0x00F81F8D]
+	GetHandleVerifier [0x013B4B1C+820540]
+	sqlite3_dbdata_init [0x014753EE+653550]
+	sqlite3_dbdata_init [0x01474E09+652041]
+	sqlite3_dbdata_init [0x014697CC+605388]
+	sqlite3_dbdata_init [0x01475D9B+656027]
+	(No symbol) [0x0124FE6C]
+	(No symbol) [0x012483B8]
+	(No symbol) [0x012484DD]
+	(No symbol) [0x01235818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:16:02,559 - INFO - Progress: retry - Retrying in 15 seconds
+2025-11-15 19:16:17,658 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 4)
+2025-11-15 19:16:17,757 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:16:55,108 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:17:02,117 - ERROR - Error during scraping attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x00EC6EE3+174339]
+	(No symbol) [0x00DF0A51]
+	(No symbol) [0x00B06FF6]
+	(No symbol) [0x00B22629]
+	(No symbol) [0x00B27110]
+	(No symbol) [0x00B20348]
+	(No symbol) [0x00B5CD39]
+	(No symbol) [0x00B5CA08]
+	(No symbol) [0x00B5DC9D]
+	(No symbol) [0x00B5DBBA]
+	(No symbol) [0x00B56DA6]
+	(No symbol) [0x00B31034]
+	(No symbol) [0x00B31F8D]
+	GetHandleVerifier [0x00F64B1C+820540]
+	sqlite3_dbdata_init [0x010253EE+653550]
+	sqlite3_dbdata_init [0x01024E09+652041]
+	sqlite3_dbdata_init [0x010197CC+605388]
+	sqlite3_dbdata_init [0x01025D9B+656027]
+	(No symbol) [0x00DFFE6C]
+	(No symbol) [0x00DF83B8]
+	(No symbol) [0x00DF84DD]
+	(No symbol) [0x00DE5818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:17:02,120 - INFO - Progress: error - Error on attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+	GetHandleVerifier [0x00EC6EE3+174339]
+	(No symbol) [0x00DF0A51]
+	(No symbol) [0x00B06FF6]
+	(No symbol) [0x00B22629]
+	(No symbol) [0x00B27110]
+	(No symbol) [0x00B20348]
+	(No symbol) [0x00B5CD39]
+	(No symbol) [0x00B5CA08]
+	(No symbol) [0x00B5DC9D]
+	(No symbol) [0x00B5DBBA]
+	(No symbol) [0x00B56DA6]
+	(No symbol) [0x00B31034]
+	(No symbol) [0x00B31F8D]
+	GetHandleVerifier [0x00F64B1C+820540]
+	sqlite3_dbdata_init [0x010253EE+653550]
+	sqlite3_dbdata_init [0x01024E09+652041]
+	sqlite3_dbdata_init [0x010197CC+605388]
+	sqlite3_dbdata_init [0x01025D9B+656027]
+	(No symbol) [0x00DFFE6C]
+	(No symbol) [0x00DF83B8]
+	(No symbol) [0x00DF84DD]
+	(No symbol) [0x00DE5818]
+	BaseThreadInitThunk [0x75E0FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x773982AE+286]
+	RtlGetAppContainerNamedObjectPath [0x7739827E+238]
+
+2025-11-15 19:17:02,133 - INFO - Progress: failed - All retry attempts exhausted
+2025-11-15 19:20:59,791 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 1)
+2025-11-15 19:20:59,791 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:21:49,516 - ERROR - Error during scraping attempt 1: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:21:49,517 - INFO - Progress: error - Error on attempt 1: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:21:49,517 - INFO - Progress: retry - Retrying in 5 seconds
+2025-11-15 19:21:54,521 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 2)
+2025-11-15 19:21:54,525 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:22:37,669 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:22:38,529 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 1)
+2025-11-15 19:22:38,529 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:22:46,455 - ERROR - Error during scraping attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1024093
+	0x10240d4
+	0xe2e71d
+	0xe580a7
+	0xe59d50
+	0xe543bb
+	0xea7254
+	0xea6c7f
+	0xea84bf
+	0xea82ba
+	0xe9c706
+	0xe6da30
+	0xe6ed54
+	0x1295744
+	0x129091a
+	0x104c322
+	0x103c458
+	0x10431dd
+	0x102c408
+	0x102c5cc
+	0x101675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:22:46,477 - INFO - Progress: error - Error on attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1024093
+	0x10240d4
+	0xe2e71d
+	0xe580a7
+	0xe59d50
+	0xe543bb
+	0xea7254
+	0xea6c7f
+	0xea84bf
+	0xea82ba
+	0xe9c706
+	0xe6da30
+	0xe6ed54
+	0x1295744
+	0x129091a
+	0x104c322
+	0x103c458
+	0x10431dd
+	0x102c408
+	0x102c5cc
+	0x101675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:22:46,482 - INFO - Progress: retry - Retrying in 10 seconds
+2025-11-15 19:22:56,483 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 3)
+2025-11-15 19:22:56,483 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:23:36,452 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:23:44,268 - ERROR - Error during scraping attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xf84093
+	0xf840d4
+	0xd8e71d
+	0xdb80a7
+	0xdb9d50
+	0xdb43bb
+	0xe07254
+	0xe06c7f
+	0xe084bf
+	0xe082ba
+	0xdfc706
+	0xdcda30
+	0xdced54
+	0x11f5744
+	0x11f091a
+	0xfac322
+	0xf9c458
+	0xfa31dd
+	0xf8c408
+	0xf8c5cc
+	0xf7675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:23:44,290 - INFO - Progress: error - Error on attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xf84093
+	0xf840d4
+	0xd8e71d
+	0xdb80a7
+	0xdb9d50
+	0xdb43bb
+	0xe07254
+	0xe06c7f
+	0xe084bf
+	0xe082ba
+	0xdfc706
+	0xdcda30
+	0xdced54
+	0x11f5744
+	0x11f091a
+	0xfac322
+	0xf9c458
+	0xfa31dd
+	0xf8c408
+	0xf8c5cc
+	0xf7675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:23:44,310 - INFO - Progress: retry - Retrying in 5 seconds
+2025-11-15 19:23:46,363 - ERROR - Error during scraping attempt 3: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:23:46,363 - INFO - Progress: error - Error on attempt 3: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:23:46,363 - INFO - Progress: retry - Retrying in 15 seconds
+2025-11-15 19:23:49,317 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 2)
+2025-11-15 19:23:49,319 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:24:01,374 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 4)
+2025-11-15 19:24:01,375 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:24:38,085 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:24:48,386 - ERROR - Error during scraping attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xaf4093
+	0xaf40d4
+	0x8fe71d
+	0x9280a7
+	0x929d50
+	0x9243bb
+	0x977254
+	0x976c7f
+	0x9784bf
+	0x9782ba
+	0x96c706
+	0x93da30
+	0x93ed54
+	0xd65744
+	0xd6091a
+	0xb1c322
+	0xb0c458
+	0xb131dd
+	0xafc408
+	0xafc5cc
+	0xae675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:24:48,386 - INFO - Progress: error - Error on attempt 2: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xaf4093
+	0xaf40d4
+	0x8fe71d
+	0x9280a7
+	0x929d50
+	0x9243bb
+	0x977254
+	0x976c7f
+	0x9784bf
+	0x9782ba
+	0x96c706
+	0x93da30
+	0x93ed54
+	0xd65744
+	0xd6091a
+	0xb1c322
+	0xb0c458
+	0xb131dd
+	0xafc408
+	0xafc5cc
+	0xae675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:24:48,410 - INFO - Progress: retry - Retrying in 10 seconds
+2025-11-15 19:24:58,412 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 3)
+2025-11-15 19:24:58,415 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:25:04,387 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:25:12,547 - ERROR - Error during scraping attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xad4093
+	0xad40d4
+	0x8de71d
+	0x9080a7
+	0x909d50
+	0x9043bb
+	0x957254
+	0x956c7f
+	0x9584bf
+	0x9582ba
+	0x94c706
+	0x91da30
+	0x91ed54
+	0xd45744
+	0xd4091a
+	0xafc322
+	0xaec458
+	0xaf31dd
+	0xadc408
+	0xadc5cc
+	0xac675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:25:12,563 - INFO - Progress: error - Error on attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xad4093
+	0xad40d4
+	0x8de71d
+	0x9080a7
+	0x909d50
+	0x9043bb
+	0x957254
+	0x956c7f
+	0x9584bf
+	0x9582ba
+	0x94c706
+	0x91da30
+	0x91ed54
+	0xd45744
+	0xd4091a
+	0xafc322
+	0xaec458
+	0xaf31dd
+	0xadc408
+	0xadc5cc
+	0xac675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:25:12,570 - INFO - Progress: failed - All retry attempts exhausted
+2025-11-15 19:25:43,199 - ERROR - Error during scraping attempt 3: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:25:43,216 - INFO - Progress: error - Error on attempt 3: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected\\chromedriver-win32\\chromedriver.exe' -> 'C:\\Users\\ngash\\appdata\\roaming\\undetected_chromedriver\\undetected_chromedriver.exe'
+2025-11-15 19:25:43,216 - INFO - Progress: retry - Retrying in 15 seconds
+2025-11-15 19:25:58,218 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 4)
+2025-11-15 19:25:58,219 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:26:51,966 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:27:00,157 - ERROR - Error during scraping attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x444093
+	0x4440d4
+	0x24e71d
+	0x2780a7
+	0x279d50
+	0x2743bb
+	0x2c7254
+	0x2c6c7f
+	0x2c84bf
+	0x2c82ba
+	0x2bc706
+	0x28da30
+	0x28ed54
+	0x6b5744
+	0x6b091a
+	0x46c322
+	0x45c458
+	0x4631dd
+	0x44c408
+	0x44c5cc
+	0x43675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:27:00,179 - INFO - Progress: error - Error on attempt 4: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x444093
+	0x4440d4
+	0x24e71d
+	0x2780a7
+	0x279d50
+	0x2743bb
+	0x2c7254
+	0x2c6c7f
+	0x2c84bf
+	0x2c82ba
+	0x2bc706
+	0x28da30
+	0x28ed54
+	0x6b5744
+	0x6b091a
+	0x46c322
+	0x45c458
+	0x4631dd
+	0x44c408
+	0x44c5cc
+	0x43675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 19:27:00,193 - INFO - Progress: failed - All retry attempts exhausted
+2025-11-15 19:34:17,348 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/safaricom-plc (attempt 1)
+2025-11-15 19:34:17,348 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:35:11,300 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 19:35:19,772 - INFO - Progress: driver_ready - Browser driver initialized successfully
+2025-11-15 19:35:19,773 - INFO - Progress: navigate - Navigating to https://crunchbase.com/organization/safaricom-plc
+2025-11-15 19:35:27,181 - INFO - Progress: human_behavior - Simulating human behavior
+2025-11-15 19:35:47,537 - INFO - Progress: cloudflare_check - Checking for Cloudflare protection
+2025-11-15 19:35:47,549 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 1
+2025-11-15 19:35:57,658 - WARNING - CAPTCHA interaction failed: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x354093
+	0x3540d4
+	0x15e71d
+	0x1aa03d
+	0x1aa41b
+	0x1f17f2
+	0x1cc954
+	0x1eee17
+	0x1cc706
+	0x19da30
+	0x19ed54
+	0x5c5744
+	0x5c091a
+	0x37c322
+	0x36c458
+	0x3731dd
+	0x35c408
+	0x35c5cc
+	0x34675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+	0
+
+2025-11-15 19:35:57,671 - WARNING - Error checking Cloudflare status: cannot access local variable 'captcha_found' where it is not associated with a value
+2025-11-15 19:36:00,682 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 2
+2025-11-15 19:36:11,056 - WARNING - CAPTCHA interaction failed: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x354093
+	0x3540d4
+	0x15e71d
+	0x1aa03d
+	0x1aa41b
+	0x1f17f2
+	0x1cc954
+	0x1eee17
+	0x1cc706
+	0x19da30
+	0x19ed54
+	0x5c5744
+	0x5c091a
+	0x37c322
+	0x36c458
+	0x3731dd
+	0x35c408
+	0x35c5cc
+	0x34675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+	0
+
+2025-11-15 19:36:11,069 - WARNING - Error checking Cloudflare status: cannot access local variable 'captcha_found' where it is not associated with a value
+2025-11-15 19:36:14,088 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 3
+2025-11-15 19:36:19,094 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 4
+2025-11-15 19:36:24,141 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 5
+2025-11-15 19:36:29,155 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 6
+2025-11-15 19:36:34,172 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 7
+2025-11-15 19:36:39,196 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 8
+2025-11-15 19:36:44,227 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 9
+2025-11-15 19:36:49,255 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 10
+2025-11-15 19:36:54,259 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 11
+2025-11-15 19:36:59,271 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 12
+2025-11-15 19:37:04,283 - INFO - Progress: cloudflare_wait - Cloudflare challenge detected, attempt 13
+2025-11-15 19:37:31,607 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 19:37:31,607 - INFO - Progress: driver_init - Initializing stealth browser driver
+2025-11-15 19:37:39,355 - INFO - Progress: driver_ready - Browser driver initialized successfully
+2025-11-15 19:37:39,356 - INFO - Progress: navigate - Navigating to https://crunchbase.com/organization/uber
+2025-11-15 22:12:00,795 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 22:12:00,800 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 22:12:30,987 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 22:12:30,987 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 22:23:59,077 - WARNING - CAPTCHA API key not configured, CAPTCHA solving disabled
+2025-11-15 22:23:59,091 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 22:23:59,093 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 22:36:48,733 - WARNING - CAPTCHA API key not configured, CAPTCHA solving disabled
+2025-11-15 22:36:48,734 - INFO - Progress: start - Starting scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 22:36:48,734 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 22:57:16,257 - INFO - Progress: start - Starting API scrape for https://crunchbase.com/organization/uber
+2025-11-15 22:57:16,260 - INFO - Progress: fetch_org - Fetching organization data for uber
+2025-11-15 22:57:16,263 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 22:57:27,072 - WARNING - API request failed (attempt 1): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 22:57:28,074 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 22:57:28,433 - WARNING - API request failed (attempt 2): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 22:57:30,435 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 22:57:30,784 - WARNING - API request failed (attempt 3): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 22:57:30,785 - ERROR - Error during API scraping: 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 22:57:30,785 - INFO - Progress: error - API scraping failed: 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:10:51,066 - INFO - Progress: start - Starting advanced scrape for https://crunchbase.com/organization/uber (attempt 1)
+2025-11-15 23:10:51,141 - INFO - Progress: driver - Creating ultra-stealth browser driver
+2025-11-15 23:11:04,759 - ERROR - Error during advanced scraping attempt 1: Remote end closed connection without response
+2025-11-15 23:11:04,759 - INFO - Progress: error - Error on attempt 1: Remote end closed connection without response
+2025-11-15 23:11:04,759 - INFO - Progress: retry - Retrying in 15 seconds
+2025-11-15 23:11:19,762 - INFO - Progress: start - Starting advanced scrape for https://crunchbase.com/organization/uber (attempt 2)
+2025-11-15 23:11:19,762 - INFO - Progress: driver - Creating ultra-stealth browser driver
+2025-11-15 23:33:14,962 - INFO - Progress: start - Starting API scrape for https://crunchbase.com/organization/uber
+2025-11-15 23:33:15,054 - INFO - Progress: fetch_org - Fetching organization data for uber
+2025-11-15 23:33:15,055 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 23:33:20,483 - WARNING - API request failed (attempt 1): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:33:21,491 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 23:33:21,933 - WARNING - API request failed (attempt 2): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:33:23,934 - INFO - Progress: api_request - Making API request to entities/organizations/uber
+2025-11-15 23:33:24,321 - WARNING - API request failed (attempt 3): 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:33:24,322 - ERROR - Error during API scraping: 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:33:24,323 - INFO - Progress: error - API scraping failed: 401 Client Error: Unauthorized for url: https://api.crunchbase.com/api/v4/entities/organizations/uber?field_ids=name%2Cdescription%2Cshort_description%2Clocation_identifiers%2Cheadquarters%2Cfounded_on%2Cnum_employees_enum%2Chomepage_url%2Clinkedin%2Ctwitter%2Cfacebook%2Ccontact_email%2Ccategories%2Cfunding_total%2Clast_funding_type%2Clast_funding_at%2Cnum_funding_rounds%2Cipo_status%2Cacquired_by%2Cacquired_on%2Cstatus
+2025-11-15 23:57:30,119 - INFO - Progress: start - Starting multi-source scrape for uber (attempt 1)
+2025-11-15 23:57:30,122 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 23:57:40,769 - INFO - Progress: start - Starting multi-source scrape for uber (attempt 1)
+2025-11-15 23:57:40,769 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 23:58:48,898 - INFO - Progress: start - Starting multi-source scrape for uber (attempt 1)
+2025-11-15 23:58:48,898 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-15 23:59:27,301 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-15 23:59:36,416 - ERROR - Error during multi-source scraping attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xf14093
+	0xf140d4
+	0xd1e71d
+	0xd480a7
+	0xd49d50
+	0xd443bb
+	0xd97254
+	0xd96c7f
+	0xd984bf
+	0xd982ba
+	0xd8c706
+	0xd5da30
+	0xd5ed54
+	0x1185744
+	0x118091a
+	0xf3c322
+	0xf2c458
+	0xf331dd
+	0xf1c408
+	0xf1c5cc
+	0xf0675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 23:59:36,416 - INFO - Progress: error - Error on attempt 1: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xf14093
+	0xf140d4
+	0xd1e71d
+	0xd480a7
+	0xd49d50
+	0xd443bb
+	0xd97254
+	0xd96c7f
+	0xd984bf
+	0xd982ba
+	0xd8c706
+	0xd5da30
+	0xd5ed54
+	0x1185744
+	0x118091a
+	0xf3c322
+	0xf2c458
+	0xf331dd
+	0xf1c408
+	0xf1c5cc
+	0xf0675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-15 23:59:36,417 - INFO - Progress: retry - Retrying in 10 seconds
+2025-11-15 23:59:46,419 - INFO - Progress: start - Starting multi-source scrape for uber (attempt 2)
+2025-11-15 23:59:46,420 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:00:15,310 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-16 00:01:23,396 - INFO - Progress: test - Running quick test for Apple_Inc.
+2025-11-16 00:01:23,396 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:12:11,625 - INFO - Progress: test - Running quick test for Apple_Inc.
+2025-11-16 00:12:11,628 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:12:34,976 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-16 00:12:47,732 - INFO - Progress: test_error - Test failed: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x9a4093
+	0x9a40d4
+	0x7ae71d
+	0x7d80a7
+	0x7d9d50
+	0x7d43bb
+	0x827254
+	0x826c7f
+	0x8284bf
+	0x8282ba
+	0x81c706
+	0x7eda30
+	0x7eed54
+	0xc15744
+	0xc1091a
+	0x9cc322
+	0x9bc458
+	0x9c31dd
+	0x9ac408
+	0x9ac5cc
+	0x99675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-16 00:14:05,169 - INFO - Progress: test - Running quick test for Apple_Inc.
+2025-11-16 00:14:05,169 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:14:17,277 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-16 00:14:28,015 - INFO - Progress: test_error - Test failed: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: useAutomationExtension
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xf04093
+	0xf040d4
+	0xd0e71d
+	0xd380a7
+	0xd39d50
+	0xd343bb
+	0xd87254
+	0xd86c7f
+	0xd884bf
+	0xd882ba
+	0xd7c706
+	0xd4da30
+	0xd4ed54
+	0x1175744
+	0x117091a
+	0xf2c322
+	0xf1c458
+	0xf231dd
+	0xf0c408
+	0xf0c5cc
+	0xef675a
+	0x75e0fcc9
+	0x773982ae
+	0x7739827e
+
+2025-11-16 00:16:56,437 - INFO - Progress: test - Running quick test for Apple_Inc.
+2025-11-16 00:16:56,440 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:17:04,761 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-16 00:17:19,565 - INFO - Progress: driver_ready - Browser driver initialized
+2025-11-16 00:17:27,539 - INFO - Progress: test_complete - Test successful - page title: Apple Inc. - Wikipedia
+2025-11-16 00:17:28,102 - INFO - Progress: start - Starting multi-source scrape for uber (attempt 1)
+2025-11-16 00:17:28,102 - INFO - Progress: driver - Creating stealth browser driver
+2025-11-16 00:17:40,797 - INFO - patching driver executable C:\Users\ngash\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2025-11-16 00:17:48,912 - INFO - Progress: driver_ready - Browser driver initialized
+2025-11-16 00:17:48,912 - INFO - Progress: linkedin - Scraping LinkedIn for uber
+2025-11-16 00:17:58,327 - INFO - LinkedIn data extracted: ['company_name_linkedin', 'description_linkedin']
+2025-11-16 00:17:58,327 - INFO - Progress: wikipedia - Scraping Wikipedia for uber
+2025-11-16 00:18:07,680 - INFO - Wikipedia data extracted: ['company_name_wikipedia', 'industry_wikipedia', 'founded_date_wikipedia', 'headquarters_wikipedia', 'employee_count_wikipedia', 'website_wikipedia', 'description_wikipedia']
+2025-11-16 00:18:07,680 - INFO - Progress: website - Scraping company website: https://www.uber.com
+2025-11-16 00:18:16,996 - INFO - Website data extracted: ['company_name_website', 'description_website']
+2025-11-16 00:18:16,996 - INFO - Progress: aggregating - Aggregating data from all sources
+2025-11-16 00:18:16,996 - INFO - Progress: save - Saving extracted data
+2025-11-16 00:18:17,001 - INFO - Progress: complete - Multi-source scraping completed
+2025-11-16 00:18:17,001 - INFO - Multi-source scraping completed for uber

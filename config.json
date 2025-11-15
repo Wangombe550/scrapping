@@ -1,0 +1,46 @@
+{
+  "scraper": {
+    "default_url": "https://crunchbase.com/organization/",
+    "max_retries": 3,
+    "retry_delay": 5,
+    "page_load_timeout": 60,
+    "cloudflare_bypass_timeout": 300,
+    "human_like_delays": {
+      "min": 1,
+      "max": 3
+    },
+    "scroll_steps": 3,
+    "stealth_mode": true,
+    "headless": false,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "dashboard": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": true,
+    "real_time_updates": true
+  },
+  "webhooks": {
+    "enabled": true,
+    "progress_endpoint": "http://localhost:5000/progress",
+    "completion_endpoint": "http://localhost:5000/completion"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "scraper.log"
+  },
+  "captcha": {
+    "service": "2captcha",
+    "api_key": "YOUR_2CAPTCHA_API_KEY",
+    "site_key": "0x4AAAAAAAC3DHQFLrDp8Lk",
+    "max_attempts": 3,
+    "timeout": 120
+  },
+  "api": {
+    "crunchbase_api_key": "YOUR_CRUNCHBASE_API_KEY",
+    "base_url": "https://api.crunchbase.com/api/v4/",
+    "rate_limit_delay": 1,
+    "max_retries": 3,
+    "timeout": 30
+  }
+}

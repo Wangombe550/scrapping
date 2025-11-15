@@ -1,0 +1,9 @@
+selenium==4.15.2
+webdriver-manager==4.0.1
+requests==2.31.0
+flask==3.0.0
+flask-socketio==5.3.6
+undetected-chromedriver==3.5.5
+selenium-wire==5.1.0
+fake-useragent==1.4.0
+pyautogui==0.9.54
